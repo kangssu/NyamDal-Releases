@@ -17,7 +17,7 @@
 - **Windows:** "추가 정보" → "실행"
 - **Mac:** 압축을 풀어 NyamDal을 응용 프로그램 폴더로 옮기고 한 번 실행한 뒤, 시스템 설정 → 개인정보 보호 및 보안 → "그래도 열기"
 
-받은 파일이 원본인지 확인하려면 릴리스의 `SHA256SUMS.txt`와 비교하세요. Windows는 `certutil -hashfile 파일이름 SHA256`, Mac은 `shasum -a 256 파일이름`입니다.
+받은 파일이 원본인지 확인하려면 릴리스 페이지에서 파일 이름 옆에 표시되는 `sha256:` 값과 비교하세요. Windows는 `certutil -hashfile 파일이름 SHA256`, Mac은 `shasum -a 256 파일이름`입니다.
 
 ## 사용법
 
